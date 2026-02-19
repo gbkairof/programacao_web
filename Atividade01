@@ -1,0 +1,42 @@
+1) Descreva as motivações para o desenvolvimento de aplicações baseadas em internet.
+
+O desenvolvimento voltado para a internet é motivado por um conjunto de requisitos não funcionais que garantem a viabilidade e a eficiência do software em larga escala:
+a) Disponibilidade: Diferente de softwares instalados localmente que dependem da máquina física estar ligada e presente, as aplicações web residem em servidores (geralmente em nuvem).
+Isso garante que o sistema esteja acessível 24 horas por dia, 7 dias por semana, de qualquer lugar do mundo com conexão à rede.
+
+b) Portabilidade: É a capacidade de rodar em diferentes ambientes sem a necessidade de recompilação ou versões específicas. Como a interface é interpretada pelo navegador (browser),
+a aplicação funciona de forma transparente em Windows, macOS, Linux, Android ou iOS, eliminando barreiras de hardware e sistema operacional.
+
+c) Segurança: A centralização dos dados no servidor permite um controle mais rígido. Atualizações de segurança e correções de vulnerabilidades são aplicadas uma única vez no backend, protegendo todos os usuários instantaneamente.
+Além disso, evita que dados sensíveis fiquem armazenados apenas em dispositivos locais vulneráveis a perdas ou furtos.
+   -> Configuração: Em aplicações locais, cada máquina de usuário exige uma instalação e configuração específica. No modelo web, a manutenção é centralizada.
+   O usuário não precisa baixar instaladores ou configurar drivers; ele apenas acessa uma URL, e a versão mais recente da "configuração" do sistema já está pronta para uso.
+
+d) Integração: A internet é baseada em protocolos universais (como HTTP/HTTPS e JSON). Isso facilita imensamente a comunicação entre diferentes sistemas (interoperabilidade).
+Uma aplicação web pode facilmente consumir dados de APIs de terceiros (pagamentos, mapas, redes sociais) ou fornecer dados para outros sistemas.
+
+e) Escalabilidade: Talvez uma das maiores motivações técnicas. Aplicações baseadas em internet podem crescer conforme a demanda. Se o número de usuários triplicar,
+é possível adicionar mais recursos ao servidor (processamento, memória, instâncias) para manter o desempenho, sem que o usuário precise trocar de computador.
+
+
+2) Quais as funções de um servidor de aplicação?
+
+O servidor de aplicação atua como um intermediário que gerencia a lógica de negócio e a comunicação com o banco de dados. Suas principais funções incluem:
+
+a) Execução da Lógica de Negócio: Ele processa as regras principais do sistema (ex: cálculos de impostos, validação de permissões de acesso).
+
+b) Conectividade com Banco de Dados: Gerencia as conexões e consultas ao banco de dados para recuperar ou salvar informações.
+
+c) Segurança e Autenticação: Verifica se o usuário tem permissão para realizar determinada ação ou acessar certos dados.
+
+d) Gerenciamento de Transações: Garante que operações complexas sejam concluídas com sucesso ou revertidas em caso de erro (princípio ACID).
+
+e) Alta Disponibilidade e Balanceamento de Carga: Distribui as requisições para evitar que o sistema fique lento ou caia quando muitos usuários acessam ao mesmo tempo.
+
+
+3) Quais as diferenças das camadas de frontend e backend?
+
+O frontend é a camada de interface voltada diretamente para o usuário, operando no lado do cliente para processar todos os elementos visuais, botões e a experiência de navegação dentro de um navegador ou aplicativo móvel.
+Por outro lado, o backend funciona no lado do servidor e atua como o centro de processamento lógico da aplicação, sendo o responsável pela segurança, pela execução das regras de negócio e pela manipulação direta de informações em bancos de dados.
+A distinção fundamental reside no fato de que o frontend prioriza a forma como a informação é apresentada e capturada visualmente, enquanto o backend foca na integridade e no processamento técnico dessa informação nos bastidores,
+estabelecendo uma conexão mútua através de APIs para que o sistema funcione como um todo.
